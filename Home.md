@@ -16,5 +16,5 @@
 - [Pull a request]()
 
 ### Information
-- [Change log](../wiki/Information.md)
+- [Change log](Information#change-log)
 - [Contact us]()
